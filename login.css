@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: blue;
+}
+body{
+    background-clip: ;
+    max-width: 1000px;
+    background-image: url(flat-design-forest-landscape_23-2149155031.avif) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.wrapper{
+    margin: 500px auto;
+    width: 500px;
+    border: 2px solid red;
+}
